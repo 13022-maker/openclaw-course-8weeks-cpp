@@ -1,0 +1,14 @@
+# build outputs
+app
+wordcount
+*.exe
+*.out
+
+# generated reports
+*.md
+
+# but keep expected markdown
+!expected/*.md
+
+# OS
+.DS_Store
