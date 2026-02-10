@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        week: [week01, week02, week03, week04, week05, week06, week07, week08]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build & run smoke test
+        run: |
+          cd ${{ matrix.week }}
+          bash ./tests/run.sh
