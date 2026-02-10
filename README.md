@@ -29,5 +29,10 @@ g++ -std=c++17 -O2 src/main.cpp -o app
 - Week07：C++ 小工具 wordcount +（選）JSON輸出
 - Week08：期末整合（校園助教小幫手：摘要/重點/小測）
 
+## Teacher Pack（私有）
+- Teacher Pack（投影片大綱、解答、評分表、老師講義）已獨立為私有 repo，避免學生直接取得解答。
+- 如需存取，請由課程教師/助教向維護者申請權限。
+- Repo：https://github.com/13022-maker/openclaw-course-8weeks-teacher（需要權限）
+
 ## License
 MIT
